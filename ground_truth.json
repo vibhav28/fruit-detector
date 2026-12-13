@@ -1,0 +1,15 @@
+{
+  "_note": "Hand-annotated visible extent of every clearly visible instance, full-resolution [x, y, w, h]. Fruit hidden almost entirely under others (a sliver only) are not counted. Used only to score the output, never by the detector.",
+  "spread_out.jpg": {
+    "apple": [[640, 85, 220, 255], [665, 393, 208, 219], [598, 745, 210, 205], [640, 1022, 222, 228], [650, 1280, 230, 247]],
+    "orange": [[328, 232, 262, 280], [290, 538, 247, 242], [268, 845, 247, 230], [283, 1097, 248, 265]]
+  },
+  "bowl_top.jpg": {
+    "apple": [[172, 455, 290, 315], [80, 765, 365, 358], [438, 898, 319, 287], [757, 787, 341, 358]],
+    "orange": [[333, 492, 442, 443], [655, 425, 325, 380]]
+  },
+  "bowl_side.jpg": {
+    "apple": [[380, 78, 362, 367], [728, 172, 320, 318], [336, 435, 286, 315], [577, 392, 390, 358], [958, 447, 105, 201]],
+    "orange": [[372, 748, 383, 375], [720, 618, 370, 352]]
+  }
+}

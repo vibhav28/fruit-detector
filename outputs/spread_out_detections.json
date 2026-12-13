@@ -1,0 +1,119 @@
+[
+  {
+    "label": "apple",
+    "score": 0.911,
+    "rival": 0.384,
+    "area_ratio": 1.26,
+    "accepted": true,
+    "box": [
+      642,
+      88,
+      218,
+      255
+    ]
+  },
+  {
+    "label": "apple",
+    "score": 0.997,
+    "rival": 0.479,
+    "area_ratio": 1.05,
+    "accepted": true,
+    "box": [
+      665,
+      392,
+      208,
+      222
+    ]
+  },
+  {
+    "label": "apple",
+    "score": 0.705,
+    "rival": 0.238,
+    "area_ratio": 0.88,
+    "accepted": true,
+    "box": [
+      605,
+      740,
+      202,
+      208
+    ]
+  },
+  {
+    "label": "apple",
+    "score": 0.751,
+    "rival": 0.267,
+    "area_ratio": 1.04,
+    "accepted": true,
+    "box": [
+      640,
+      1022,
+      210,
+      232
+    ]
+  },
+  {
+    "label": "apple",
+    "score": 0.528,
+    "rival": 0.12,
+    "area_ratio": 0.44,
+    "accepted": true,
+    "box": [
+      698,
+      1305,
+      178,
+      220
+    ]
+  },
+  {
+    "label": "orange",
+    "score": 0.965,
+    "rival": 0.444,
+    "area_ratio": 1.29,
+    "accepted": true,
+    "box": [
+      325,
+      230,
+      265,
+      300
+    ]
+  },
+  {
+    "label": "orange",
+    "score": 0.991,
+    "rival": 0.497,
+    "area_ratio": 1.05,
+    "accepted": true,
+    "box": [
+      290,
+      520,
+      250,
+      262
+    ]
+  },
+  {
+    "label": "orange",
+    "score": 0.824,
+    "rival": 0.422,
+    "area_ratio": 0.99,
+    "accepted": true,
+    "box": [
+      268,
+      830,
+      250,
+      272
+    ]
+  },
+  {
+    "label": "orange",
+    "score": 0.668,
+    "rival": 0.337,
+    "area_ratio": 1.06,
+    "accepted": true,
+    "box": [
+      282,
+      1088,
+      252,
+      275
+    ]
+  }
+]
